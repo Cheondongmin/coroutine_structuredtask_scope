@@ -1,0 +1,1 @@
+rootProject.name = "coroutine_structuredtask_scope"

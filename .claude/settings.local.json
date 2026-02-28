@@ -1,0 +1,12 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(java:*)",
+      "Bash(head:*)",
+      "Bash(/c/Users/aehda/.jdks/corretto-21.0.3/bin/java.exe:*)",
+      "Bash(cd /c/Users/aehda/IdeaProjects/coroutine_structuredtask_scope && JAVA_HOME=\"/c/Users/aehda/.jdks/corretto-21.0.3\" ./gradlew build -x test 2>&1)",
+      "Bash(wmic cpu:*)",
+      "Bash(grep:*)"
+    ]
+  }
+}
